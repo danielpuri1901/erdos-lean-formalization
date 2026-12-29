@@ -9,7 +9,7 @@ Design: [docs/superpowers/specs/2026-10-02-lean-formalization-harness-design.md]
 
 ## Results
 
-`PROOFS.md` lists the 26 Lean proofs that the checker accepted, each with the frozen statement, the accepted commit and the checker's log; the files are copied under `proofs/<id>/`.
+`PROOFS.md` lists the 28 Lean proofs that the checker accepted, each with the frozen statement, the accepted commit and the checker's log; the files are copied under `proofs/<id>/`.
 `paper/main.pdf` is a short paper on the project (source in `paper/main.tex`).
 The plain-language write-up is `docs/writeup/untrusted-prover-trusted-referee.html`, and the run records are in `docs/`.
 No open problem was solved; the two partial results on open problems are on the branches `deep/catchup` and `deep/a000224`.
